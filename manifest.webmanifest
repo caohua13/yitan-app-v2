@@ -1,0 +1,14 @@
+{
+  "name": "衣碳 · 校园旧衣回收台账",
+  "short_name": "衣碳",
+  "description": "校园旧衣回收的投递台账、碳减排核算与绿色权益结算",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5FBF2",
+  "theme_color": "#7CB342",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
